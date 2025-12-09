@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+body {
+    display: flex;
+    background-color: rgb(241, 241, 241);
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    flex-direction: column; 
+    background-color: white;
+    width: 700px;
+    height: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.container h1 {
+    margin-top: 80px;
+    font-size: 45px;
+}
+
+.pesquisa {
+    margin-top: 30px;
+}
+
+.pesquisa input {
+    padding: 15px;
+    width: 320px;
+    border-radius: 8px;
+    border: 1px solid rgb(100, 157, 232);
+}
+
+.pesquisa button {
+    padding: 15px;
+    margin-left: 10px;
+    border-radius: 8px;
+    background-color: rgb(57, 163, 245);
+    border: none;
+    color: white;
+}
+
+.resposta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.resposta p {
+    line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+    .container h1 {
+        font-size: 32px; 
+    }
+
+    .pesquisa {
+        flex-direction: column; 
+        align-items: center;
+    }
+
+    .pesquisa input {
+        width: 100%; 
+    }
+
+    .pesquisa button {
+        margin-left: 0;
+        margin-top: 10px;
+        width: 100%; 
+    }
+}
